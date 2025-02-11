@@ -58,7 +58,7 @@ RAGO currently supports OpenAI as the backend for both the Augmented (Embeddings
   - Knowledge of embedding models and LLM APIs (beginner level)
 - Duration: 350 hours
 - Complexity: Medium
-- Potential Mentor(s): Ivan Ogasawara, Sandro Loch
+- Potential Mentor(s): Ivan Ogasawara, Ever Vino, Sandro Loch
 
 ### References
 
